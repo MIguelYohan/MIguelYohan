@@ -1,7 +1,5 @@
-<h2 align="center">Stack principal</h2>
-
 <p align="center">
-  Tecnologias que uso no dia a dia para construir aplicações web, do back-end à interface.
+  <img src="./github-metrics.svg" alt="Métricas do GitHub" />
 </p>
 
 <p align="center">
@@ -20,18 +18,4 @@
   <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3">
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" height="32" />
   </a>
-</p>
-
----
-
-<h2 align="center">Métricas</h2>
-
-<p align="center">
-  Estatísticas do meu GitHub geradas automaticamente com o
-  <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>,
-  usando o <a href="https://github.com/lowlighter/metrics/blob/master/source/templates/classic/README.md">template <code>classic</code></a>.
-</p>
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="Métricas do GitHub geradas com lowlighter/metrics (template classic)" />
 </p>
