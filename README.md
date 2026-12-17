@@ -24,6 +24,9 @@
           <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" height="32" />
         </a>
       </p>
+      <p align="center">
+        <img src="./sharks.gif" alt="Animação de tubarões nadando" width="400" />
+      </p>
     </td>
     <td align="center" valign="top" width="50%">
       <p align="center">
